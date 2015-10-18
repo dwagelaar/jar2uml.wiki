@@ -22,7 +22,7 @@ To download and install the Jar2UML Eclipse plugin, install it from [Eclipse Mar
 
 ## Usage scenarios
 
-* Importing Jar files
+* [Importing Jar files]
 * Importing Jar file dependencies
 * Importing Java projects
 * Importing Java project dependencies
